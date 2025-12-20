@@ -4,19 +4,97 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Website</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <header>
-
+    <header class="main-header p-2">
+        <div class="logo"></div>
+        <nav class="flex">
+            <a class="border p-2 w-32 text-center solid" href="#home-page">Home</a>
+            <a class="border p-2 w-32 text-center solid" href="#our-profile">Our Profile</a>
+            <a class="border p-2 w-32 text-center solid" href="#">Portfolio</a>
+            <a class="border p-2 w-32 text-center solid" href="#message-us">Message Us</a>
+        </nav>
     </header>
 
+    <hr>
     <main>
+        <!-- Home -->
+        <section id="home-page" class="min-h-[500px] mx-16 my-8">
+            <h2 class="text-3xl font-medium" id="welcome-speech">Welcome to Our Website</h2>
+            <p class="mt-2">Ini adalah website latihan pertama</p>
+        </section>
 
+    <hr>
+        <!-- Our Profile -->
+        <section id="our-profile" class="min-h-[500px] mx-16 my-8">
+            <h2 class="text-3xl font-medium">Our Headquarter</h2>
+            <di class="flex gap-50 mt-15">
+                <div class="text-center">
+                    <div class="w-32 h-32 border-2 border-black rounded-full mx-auto"></div>
+                    <p class="mt-4">Jakarta</p>
+                </div>
+            
+                <div>
+                    <div class="w-32 h-32 border-2 border-black rounded-full mx-auto"></div>
+                    <p class="mt-4">Kalimantan Timur</p>
+                </div>
+            <div>
+        </section>
+
+    <hr>
+        <!-- Message Us -->
+        <section id="message-us" class="min-h-[500px] mx-16 my-8">
+            <header>
+                <h2 class="text-3xl font-medium">Message Us</h2>
+            </header>
+
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-12 mt-15">
+            <form id="messageForm" class="space-y-4">
+                <div class="flex items-center gap-4">
+                    <label class="w-32">Nama</label>
+                    <input type="text" id="nama" class="flex-1 border px-3 py-2 rounded" placeholder="Nama">
+                </div>
+                <div class="flex items-center gap-4">
+                    <label class="w-32">Tanggal Lahir</label>
+                    <input type="date" id="tanggal" class="flex-1 border px-3 py-2 rounded">
+                </div>
+                <div class="flex items-center gap-4">
+                    <label class="w-32">Jenis Kelamin</label>
+                    <div class="flex gap-4">
+                        <label class="flex items-center gap-1">
+                            <input type="radio" name="jk" value="Laki-Laki" checked>
+                            Laki-Laki
+                        </label>
+                        <label class="flex items-center gap-1">
+                            <input type="radio" name="jk" value="Perempuan">
+                            Perempuan
+                        </label>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <label class="w-32">Pesan</label>
+                    <textarea id="pesan" class="flex-1 border px-3 py-2 rounded h-24"
+                        placeholder="Pesan"></textarea>
+                </div>
+                <button type="submit" class="w-full border py-2 rounded bg-gray-100 hover:bg-gray-200">Submit</button>
+            </form>
+
+            <div class="border p-4">
+                <p class="font-bold mb-4">Current time : <span id="time"></span></p>
+                <p><b>Nama</b> : <span id="outNama">-</span></p>
+                <p><b>Tanggal Lahir</b> : <span id="outTanggal">-</span></p>
+                <p><b>Jenis Kelamin</b> : <span id="outJK">-</span></p>
+                <p><b>Pesan</b> : <span id="outPesan">-</span></p>
+            </div>
+            </div>
+        </section>
     </main>
 
+    <hr>
     <footer>
-
+        <p class="text-center p-4">Created By elinnn</p>
     </footer>
 
     <script src="js/script.js"></script>
